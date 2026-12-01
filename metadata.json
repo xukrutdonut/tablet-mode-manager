@@ -1,0 +1,15 @@
+{
+  "description": "Tablet Mode Manager - Control y configuración del modo tableta para Surface",
+  "name": "Tablet Mode Manager",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48", 
+    "49"
+  ],
+  "uuid": "tablet-mode-manager@arkantu.local",
+  "version": 1,
+  "url": "https://github.com/arkantu/tablet-mode-manager",
+  "settings-schema": "org.gnome.shell.extensions.tablet-mode-manager"
+}

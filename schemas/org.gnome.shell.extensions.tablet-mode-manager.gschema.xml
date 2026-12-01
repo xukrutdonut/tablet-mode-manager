@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gnome-shell-extensions">
+  <schema id="org.gnome.shell.extensions.tablet-mode-manager" path="/org/gnome/shell/extensions/tablet-mode-manager/">
+    
+    <key name="tablet-mode-enabled" type="b">
+      <default>false</default>
+      <summary>Tablet Mode Enabled</summary>
+      <description>Whether tablet mode is currently enabled</description>
+    </key>
+    
+    <key name="auto-rotation-enabled" type="b">
+      <default>false</default>
+      <summary>Auto Rotation Enabled</summary>
+      <description>Whether automatic screen rotation is enabled</description>
+    </key>
+    
+    <key name="virtual-keyboard-enabled" type="b">
+      <default>false</default>
+      <summary>Virtual Keyboard Enabled</summary>
+      <description>Whether the virtual keyboard is enabled</description>
+    </key>
+    
+    <key name="sensitivity-level" type="i">
+      <default>5</default>
+      <range min="1" max="10"/>
+      <summary>Touch Sensitivity Level</summary>
+      <description>Level of touch sensitivity (1-10)</description>
+    </key>
+    
+    <key name="rotation-lock" type="b">
+      <default>false</default>
+      <summary>Rotation Lock</summary>
+      <description>Whether screen rotation is locked</description>
+    </key>
+    
+    <key name="preferred-orientation" type="s">
+      <default>'landscape'</default>
+      <choices>
+        <choice value='landscape'/>
+        <choice value='portrait'/>
+        <choice value='inverted'/>
+        <choice value='right'/>
+      </choices>
+      <summary>Preferred Orientation</summary>
+      <description>Preferred screen orientation when locked</description>
+    </key>
+    
+  </schema>
+</schemalist>
